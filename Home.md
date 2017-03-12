@@ -15,7 +15,7 @@
 - [ ] [Награды и премии](https://github.com/kenrube/Fantlab-client/wiki/Награды-и-премии)
  - [ ] [Список премий](https://github.com/kenrube/Fantlab-client/wiki/Список-премий)
  - [ ] [Премия](https://github.com/kenrube/Fantlab-client/wiki/Премия)
- - [ ] Награждение
+ - [ ] [Награждение](https://github.com/kenrube/Fantlab-client/wiki/Награждение)
 
 ## 2 этап
 - [ ] [Регистрация](https://github.com/kenrube/Fantlab-client/wiki/Регистрация)
