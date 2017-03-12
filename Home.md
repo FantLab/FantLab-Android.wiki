@@ -31,7 +31,7 @@
 ## 3 этап
 - [ ] [Расширенный поиск](https://github.com/kenrube/Fantlab-client/wiki/Расширенный-поиск)
 - [ ] Расширенный редактор
-- [ ] Авторские колонки
+- [ ] [Авторские колонки](https://github.com/kenrube/Fantlab-client/wiki/Авторские-колонки)
 - [ ] [Подписки](https://github.com/kenrube/Fantlab-client/wiki/Подписки)
 - [ ] [Сравнение изданий](https://github.com/kenrube/Fantlab-client/wiki/Сравнение-изданий)
 - [ ] [Фильмы](https://github.com/kenrube/Fantlab-client/wiki/Фильмы)
