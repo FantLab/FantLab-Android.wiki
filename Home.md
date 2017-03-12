@@ -6,7 +6,7 @@
  - [ ] [Библиография автора](https://github.com/kenrube/Fantlab-client/wiki/Библиография-автора)
  - [ ] [Произведение](https://github.com/kenrube/Fantlab-client/wiki/Произведение)
  - [ ] [Издание](https://github.com/kenrube/Fantlab-client/wiki/Издание)
-- [ ] Новости
+- [ ] [Новости](https://github.com/kenrube/Fantlab-client/wiki/Новости)
 - [ ] Личка
 - [ ] [Поиск](https://github.com/kenrube/Fantlab-client/wiki/Поиск)
  - [ ] [По штрих-коду](https://github.com/kenrube/Fantlab-client/wiki/Поиск-по-штрих-коду)
