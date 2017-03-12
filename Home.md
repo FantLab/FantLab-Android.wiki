@@ -8,7 +8,7 @@
  - [ ] [Издание](https://github.com/kenrube/Fantlab-client/wiki/Издание)
 - [ ] Новости
 - [ ] Личка
-- [ ] Поиск
+- [ ] [Поиск](https://github.com/kenrube/Fantlab-client/wiki/Поиск)
  - [ ] По штрих-коду
 - [ ] Профиль
 - [ ] Книжные полки
