@@ -11,8 +11,7 @@
 - [ ] [Поиск](https://github.com/kenrube/Fantlab-client/wiki/Поиск)
  - [ ] [По штрих-коду](https://github.com/kenrube/Fantlab-client/wiki/Поиск-по-штрих-коду)
 - [ ] [Профиль](https://github.com/kenrube/Fantlab-client/wiki/Профиль)
-- [ ] Книжные полки
- - [ ] Локальные
+- [ ] [Книжные полки](https://github.com/kenrube/Fantlab-client/wiki/Книжные-полки)
 - [ ] [Награды и премии](https://github.com/kenrube/Fantlab-client/wiki/Награды-и-премии)
  - [ ] [Список премий](https://github.com/kenrube/Fantlab-client/wiki/Список-премий)
  - [ ] [Премия](https://github.com/kenrube/Fantlab-client/wiki/Премия)
