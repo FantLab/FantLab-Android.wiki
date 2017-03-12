@@ -22,7 +22,7 @@
 - [ ] [Восстановление пароля](https://github.com/kenrube/Fantlab-client/wiki/Восстановление-пароля)
 - [ ] [Рейтинги](https://github.com/kenrube/Fantlab-client/wiki/Рейтинги)
 - [ ] [Пользователи](https://github.com/kenrube/Fantlab-client/wiki/Пользователи)
-- [ ] Контакты
+- [ ] [Контакты](https://github.com/kenrube/Fantlab-client/wiki/Контакты)
 - [ ] Форум
  - [ ] Лента
 - [ ] [Лента отзывов](https://github.com/kenrube/Fantlab-client/wiki/Лента-отзывов)
