@@ -33,7 +33,7 @@
 - [ ] Расширенный редактор
 - [ ] Авторские колонки
 - [ ] [Подписки](https://github.com/kenrube/Fantlab-client/wiki/Подписки)
-- [ ] Сравнение изданий
+- [ ] [Сравнение изданий](https://github.com/kenrube/Fantlab-client/wiki/Сравнение-изданий)
 - [ ] Фильмы
 - [ ] Прочее
 
