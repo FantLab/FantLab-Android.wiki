@@ -29,7 +29,7 @@
 - [ ] [Рекомендации](https://github.com/kenrube/Fantlab-client/wiki/Рекомендации)
 
 ## 3 этап
-- [ ] Расширенный поиск
+- [ ] [Расширенный поиск](https://github.com/kenrube/Fantlab-client/wiki/Расширенный-поиск)
 - [ ] Расширенный редактор
 - [ ] Авторские колонки
 - [ ] [Подписки](https://github.com/kenrube/Fantlab-client/wiki/Подписки)
