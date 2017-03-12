@@ -34,7 +34,7 @@
 - [ ] Авторские колонки
 - [ ] [Подписки](https://github.com/kenrube/Fantlab-client/wiki/Подписки)
 - [ ] [Сравнение изданий](https://github.com/kenrube/Fantlab-client/wiki/Сравнение-изданий)
-- [ ] Фильмы
+- [ ] [Фильмы](https://github.com/kenrube/Fantlab-client/wiki/Фильмы)
 - [ ] Прочее
 
 # Известные мобильные начинания "под Fantlab"
