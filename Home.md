@@ -9,7 +9,7 @@
 - [ ] Новости
 - [ ] Личка
 - [ ] [Поиск](https://github.com/kenrube/Fantlab-client/wiki/Поиск)
- - [ ] По штрих-коду
+ - [ ] [По штрих-коду](https://github.com/kenrube/Fantlab-client/wiki/Поиск-по-штрих-коду)
 - [ ] Профиль
 - [ ] Книжные полки
 - [ ] [Награды и премии](https://github.com/kenrube/Fantlab-client/wiki/Награды-и-премии)
