@@ -20,7 +20,7 @@
 ## 2 этап
 - [ ] [Регистрация](https://github.com/kenrube/Fantlab-client/wiki/Регистрация)
 - [ ] [Восстановление пароля](https://github.com/kenrube/Fantlab-client/wiki/Восстановление-пароля)
-- [ ] Рейтинги
+- [ ] [Рейтинги](https://github.com/kenrube/Fantlab-client/wiki/Рейтинги)
 - [ ] Пользователи
 - [ ] Контакты
 - [ ] Форум
