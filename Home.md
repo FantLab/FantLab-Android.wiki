@@ -24,7 +24,7 @@
 - [ ] [Пользователи](https://github.com/kenrube/Fantlab-client/wiki/Пользователи)
 - [ ] [Контакты](https://github.com/kenrube/Fantlab-client/wiki/Контакты)
 - [ ] Форум
- - [ ] Лента
+ - [ ] [Лента](https://github.com/kenrube/Fantlab-client/wiki/Лента-форума)
 - [ ] [Лента отзывов](https://github.com/kenrube/Fantlab-client/wiki/Лента-отзывов)
 - [ ] [Рекомендации](https://github.com/kenrube/Fantlab-client/wiki/Рекомендации)
 
