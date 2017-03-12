@@ -25,7 +25,7 @@
 - [ ] Контакты
 - [ ] Форум
  - [ ] Лента
-- [ ] Лента отзывов
+- [ ] [Лента отзывов](https://github.com/kenrube/Fantlab-client/wiki/Лента-отзывов)
 - [ ] [Рекомендации](https://github.com/kenrube/Fantlab-client/wiki/Рекомендации)
 
 ## 3 этап
