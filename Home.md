@@ -7,7 +7,7 @@
  - [ ] [Произведение](https://github.com/kenrube/Fantlab-client/wiki/Произведение)
  - [ ] [Издание](https://github.com/kenrube/Fantlab-client/wiki/Издание)
 - [ ] [Новости](https://github.com/kenrube/Fantlab-client/wiki/Новости)
-- [ ] Личка
+- [ ] [Личка](https://github.com/kenrube/Fantlab-client/wiki/Личка)
 - [ ] [Поиск](https://github.com/kenrube/Fantlab-client/wiki/Поиск)
  - [ ] [По штрих-коду](https://github.com/kenrube/Fantlab-client/wiki/Поиск-по-штрих-коду)
 - [ ] Профиль
