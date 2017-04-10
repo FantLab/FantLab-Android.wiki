@@ -1,4 +1,5 @@
 # TODO
+Домен API: api.fantlab.ru
 ## 1 этап
 - [ ] [Авторизация](https://github.com/kenrube/Fantlab-client/wiki/Авторизация)
 - [ ] [Каталоги](https://github.com/kenrube/Fantlab-client/wiki/Каталоги)
