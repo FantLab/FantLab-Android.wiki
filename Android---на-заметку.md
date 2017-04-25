@@ -19,6 +19,7 @@ links:
  - [DrawerLayout-like ViewGroup, where a "drawer" is hidden under the content view, which can be shifted to make the drawer visible.](https://github.com/yarolegovich/SlidingRootNav)
 
 example apps:
+ - [The Google I/O 2016 Android App](https://github.com/google/iosched)
  - [From UI Proposal to Code :notes::arrow_forward:](https://github.com/andremion/Music-Player)
  - [Plaid - An Android app which provides design news & inspiration as well as being an example of implementing material design.](https://github.com/nickbutcher/plaid)
  - [Simple habit tracker for Android](https://github.com/iSoron/uhabits)
