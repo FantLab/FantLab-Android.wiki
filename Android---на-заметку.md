@@ -19,6 +19,7 @@ links:
  - [DrawerLayout-like ViewGroup, where a "drawer" is hidden under the content view, which can be shifted to make the drawer visible.](https://github.com/yarolegovich/SlidingRootNav)
  - [LastAdapter](https://github.com/nitrico/LastAdapter)
  - [FontBinder](https://github.com/nitrico/FontBinder)
+ - [SimpleSectionedRecyclerViewAdapter](https://gist.github.com/gabrielemariotti/4c189fb1124df4556058)
 
 example apps:
  - [The Google I/O 2016 Android App](https://github.com/google/iosched)
