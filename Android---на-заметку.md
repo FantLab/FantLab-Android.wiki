@@ -17,6 +17,8 @@ links:
  - [Button which is visible while user holds it. Main use case is controlling audio recording state (like in Telegram, Viber, VK).](https://github.com/dewarder/HoldingButton)
  - [Material Design implementation for Android 4.0+. Shadows, ripples, vectors, fonts, animations, widgets, rounded corners and more.](https://github.com/ZieIony/Carbon)
  - [DrawerLayout-like ViewGroup, where a "drawer" is hidden under the content view, which can be shifted to make the drawer visible.](https://github.com/yarolegovich/SlidingRootNav)
+ - [LastAdapter](https://github.com/nitrico/LastAdapter)
+ - [FontBinder](https://github.com/nitrico/FontBinder)
 
 example apps:
  - [The Google I/O 2016 Android App](https://github.com/google/iosched)
