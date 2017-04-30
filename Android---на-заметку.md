@@ -4,6 +4,14 @@ gradle:
  - [AndroidProGuardTask](https://android.googlesource.com/platform/tools/base/+/master/build-system/gradle-core/src/main/groovy/com/android/build/gradle/tasks/AndroidProGuardTask.java)
  - [DSL Reference](https://google.github.io/android-gradle-dsl/current/index.html)
  - [BuildType](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.BuildType.html)
+ - https://docs.gradle.org/current/userguide/userguide.html
+ - https://docs.gradle.org/current/dsl/
+ - https://gradle.org/install
+ - https://developer.android.com/studio/build/index.html
+ - http://gregloesch.com/dev/2015/08/19/Android-Gradle-Learnings.html
+ - https://docs.gradle.org/current/userguide/build_lifecycle.html
+ - http://tools.android.com/tech-docs/new-build-system/user-guide
+ - http://trickyandroid.com/gradle-tip-2-understanding-syntax/
 
 links:
  - [Open-Source Android Apps](https://github.com/pcqpcq/open-source-android-apps)
