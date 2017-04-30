@@ -1,3 +1,10 @@
+gradle:
+ - [Исходники](https://android.googlesource.com/platform/tools/base/+/master/build-system/gradle-core/src/main/groovy/com/android/build/gradle?autodive=0/)
+ - [TaskManager](https://android.googlesource.com/platform/tools/base/+/master/build-system/gradle-core/src/main/groovy/com/android/build/gradle/internal/TaskManager.java)
+ - [AndroidProGuardTask](https://android.googlesource.com/platform/tools/base/+/master/build-system/gradle-core/src/main/groovy/com/android/build/gradle/tasks/AndroidProGuardTask.java)
+ - [DSL Reference](https://google.github.io/android-gradle-dsl/current/index.html)
+ - [BuildType](https://google.github.io/android-gradle-dsl/current/com.android.build.gradle.internal.dsl.BuildType.html)
+
 links:
  - [Open-Source Android Apps](https://github.com/pcqpcq/open-source-android-apps)
  - [Do's and Don'ts for Android development, by Futurice developers](https://github.com/futurice/android-best-practices)
