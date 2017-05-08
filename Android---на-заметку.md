@@ -13,6 +13,14 @@ gradle:
  - http://tools.android.com/tech-docs/new-build-system/user-guide
  - http://trickyandroid.com/gradle-tip-2-understanding-syntax/
 
+other:
+ - [DataBinding: ускоряем разработку приложений под Android](https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding)
+ - [Реализовываем MVVM в Android](https://stfalcon.com/ru/blog/post/android-mvvm)
+ - [Android API demos](https://github.com/android/platform_development/tree/master/samples/ApiDemos/src/com/example/android/apis)
+ - [PathMorphing with AnimatedVectorDrawables in Android](https://lewismcgeary.github.io/posts/animated-vector-drawable-pathMorphing/)
+ - [Android niceties](http://androidniceties.tumblr.com/)
+ - [Repository Design Pattern](https://medium.com/@krzychukosobudzki/repository-design-pattern-bc490b256006)
+
 links:
  - [Open-Source Android Apps](https://github.com/pcqpcq/open-source-android-apps)
  - [Do's and Don'ts for Android development, by Futurice developers](https://github.com/futurice/android-best-practices)
@@ -35,6 +43,7 @@ links:
  - [LastAdapter](https://github.com/nitrico/LastAdapter)
  - [FontBinder](https://github.com/nitrico/FontBinder)
  - [SimpleSectionedRecyclerViewAdapter](https://gist.github.com/gabrielemariotti/4c189fb1124df4556058)
+ - [Side menu with some categories to choose](https://github.com/Yalantis/Side-Menu.Android)
 
 example apps:
  - [The Google I/O 2016 Android App](https://github.com/google/iosched)
@@ -63,3 +72,4 @@ example apps:
  - [Lightweight pedometer app for Android using the hardware step sensor](https://github.com/j4velin/Pedometer)
  - [[Android MVP Architecture] Android App starter based on Android + MVP + Dagger2 + RxJava2 + Robolectric + Espresso + Mockito + JaCoCo](https://github.com/ravidsrk/android-mvp-starter)
  - [The camera app that takes pictures from both sides of your world ! :camera:](https://github.com/andyb129/FlipsideCamera)
+ - [RxJava-android-structure](https://github.com/manuelvicnt/RxJava-android-structure)
