@@ -18,6 +18,11 @@ layout inflater:
  - https://github.com/tmorcinek/android-codegenerator-library
  - http://www.xmltojava.com/
 
+common data:
+ - https://developer.android.com/studio/publish/app-signing.html#considerations
+ - https://stackoverflow.com/questions/5745243/data-sharing-between-two-applications
+ - https://www.ibm.com/developerworks/library/x-androidsecurity/x-androidsecurity-pdf.pdf
+
 other:
  - [DataBinding: ускоряем разработку приложений под Android](https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding)
  - [Реализовываем MVVM в Android](https://stfalcon.com/ru/blog/post/android-mvvm)
