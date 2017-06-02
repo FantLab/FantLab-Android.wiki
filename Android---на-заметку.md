@@ -13,6 +13,11 @@ gradle:
  - http://tools.android.com/tech-docs/new-build-system/user-guide
  - http://trickyandroid.com/gradle-tip-2-understanding-syntax/
 
+layout inflater:
+ - https://www.quora.com/Why-we-need-to-convert-our-XML-to-Java-in-Android-What-is-Layout-Inflater-in-Android
+ - https://github.com/tmorcinek/android-codegenerator-library
+ - http://www.xmltojava.com/
+
 other:
  - [DataBinding: ускоряем разработку приложений под Android](https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding)
  - [Реализовываем MVVM в Android](https://stfalcon.com/ru/blog/post/android-mvvm)
