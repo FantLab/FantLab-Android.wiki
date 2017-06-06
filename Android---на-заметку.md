@@ -1,3 +1,13 @@
+deep link:
+ - http://developer-android.unlimited-translate.org/training/app-indexing/deep-linking.html
+ - https://medium.com/@ageitgey/everything-you-need-to-know-about-implementing-ios-and-android-mobile-deep-linking-f4348b265b49
+ - https://stackoverflow.com/questions/4093150/get-referrer-after-installing-app-from-android-market
+ - https://blog.branch.io/technical-guide-to-deep-linking-android-app-links/
+ - https://www.adjust.com/blog/dive-into-deeplinking
+ - https://stackoverflow.com/questions/3469908/make-a-link-in-the-android-browser-start-up-my-app
+ - https://developers.tune.com/sdk/deep-linking-to-your-mobile-app-from-your-website/#_ga=2.34753953.1021355070.1496743809-14351374.1496743809
+ - https://paul.kinlan.me/deep-app-linking-on-android-and-chrome/
+
 gradle:
  - [Исходники](https://android.googlesource.com/platform/tools/base/+/master/build-system/gradle-core/src/main/groovy/com/android/build/gradle?autodive=0/)
  - [TaskManager](https://android.googlesource.com/platform/tools/base/+/master/build-system/gradle-core/src/main/groovy/com/android/build/gradle/internal/TaskManager.java)
