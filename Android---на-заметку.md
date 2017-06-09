@@ -66,6 +66,7 @@ links:
  - [Side menu with some categories to choose](https://github.com/Yalantis/Side-Menu.Android)
 
 example apps:
+ - [Materialistic](https://github.com/hidroh/materialistic)
  - [The Google I/O 2016 Android App](https://github.com/google/iosched)
  - [From UI Proposal to Code :notes::arrow_forward:](https://github.com/andremion/Music-Player)
  - [Plaid - An Android app which provides design news & inspiration as well as being an example of implementing material design.](https://github.com/nickbutcher/plaid)
