@@ -64,6 +64,7 @@ links:
  - [FontBinder](https://github.com/nitrico/FontBinder)
  - [SimpleSectionedRecyclerViewAdapter](https://gist.github.com/gabrielemariotti/4c189fb1124df4556058)
  - [Side menu with some categories to choose](https://github.com/Yalantis/Side-Menu.Android)
+ - [**Cool destroy animation**](https://yalantis.com/blog/star-wars-the-force-awakens-or-how-to-crumble-view-into-tiny-pieces-on-android/)
 
 example apps:
  - [Materialistic](https://github.com/hidroh/materialistic)
