@@ -1,3 +1,12 @@
+to read:
+ - [Exploring the new Android Architecture Components library](https://medium.com/exploring-android/exploring-the-new-android-architecture-components-c33b15d89c23)
+ - [Beautiful animations using Android ConstraintLayout](https://robinhood.engineering/beautiful-animations-using-android-constraintlayout-eee5b72ecae3)
+ - [Android “launchMode” (Visualized)](https://medium.com/@iammert/android-launchmode-visualized-8843fc833dbe)
+ - [Associate Android Developer Certification Exam](https://android.jlelse.eu/associate-android-developer-certification-exam-33da6318211a)
+ - [Android: Intents Tutorial](https://www.raywenderlich.com/160019/android-intents-tutorial-2)
+ - [Гайд для разработчиков по собеседованиям в крупнейшие американские ИТ-компании](https://vc.ru/p/it-interview-guide)
+ - [Idiomatic Kotlin. Best Practices.](https://blog.philipphauer.de/idiomatic-kotlin-best-practices/)
+
 deep link:
  - http://developer-android.unlimited-translate.org/training/app-indexing/deep-linking.html
  - https://medium.com/@ageitgey/everything-you-need-to-know-about-implementing-ios-and-android-mobile-deep-linking-f4348b265b49
