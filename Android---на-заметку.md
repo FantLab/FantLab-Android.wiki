@@ -51,6 +51,7 @@ other:
  - [Repository Design Pattern](https://medium.com/@krzychukosobudzki/repository-design-pattern-bc490b256006)
 
 links:
+ - [Constraint Layout](https://constraintlayout.com/)
  - [Open-Source Android Apps](https://github.com/pcqpcq/open-source-android-apps)
  - [Do's and Don'ts for Android development, by Futurice developers](https://github.com/futurice/android-best-practices)
  - [Compiled & Curated List of Resources for Android Developers](https://github.com/wahibhaq/ultimate-resources-android-devs)
@@ -74,8 +75,10 @@ links:
  - [SimpleSectionedRecyclerViewAdapter](https://gist.github.com/gabrielemariotti/4c189fb1124df4556058)
  - [Side menu with some categories to choose](https://github.com/Yalantis/Side-Menu.Android)
  - [**Cool destroy animation**](https://yalantis.com/blog/star-wars-the-force-awakens-or-how-to-crumble-view-into-tiny-pieces-on-android/)
+ - [Configurable animations based on points](https://github.com/glomadrian/Grav)
 
 example apps:
+ - [Kotlin RSS reader using Google android architecture components libraries](https://github.com/msesma/Karchitec)
  - [Materialistic](https://github.com/hidroh/materialistic)
  - [The Google I/O 2016 Android App](https://github.com/google/iosched)
  - [From UI Proposal to Code :notes::arrow_forward:](https://github.com/andremion/Music-Player)
