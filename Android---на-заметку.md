@@ -51,6 +51,7 @@ other:
  - [Repository Design Pattern](https://medium.com/@krzychukosobudzki/repository-design-pattern-bc490b256006)
 
 links:
+ - [Feather for DI](https://github.com/zsoltherpai/feather/blob/master/feather/src/main/java/org/codejargon/feather/Feather.java)
  - [Constraint Layout](https://constraintlayout.com/)
  - [Open-Source Android Apps](https://github.com/pcqpcq/open-source-android-apps)
  - [Do's and Don'ts for Android development, by Futurice developers](https://github.com/futurice/android-best-practices)
@@ -78,6 +79,8 @@ links:
  - [Configurable animations based on points](https://github.com/glomadrian/Grav)
 
 example apps:
+ - [Romain Guy - animated paths](https://github.com/romainguy/road-trip)
+ - [Romain Guy - Google I/O 2014](https://github.com/romainguy/google-io-2014)
  - [Kotlin RSS reader using Google android architecture components libraries](https://github.com/msesma/Karchitec)
  - [Materialistic](https://github.com/hidroh/materialistic)
  - [The Google I/O 2016 Android App](https://github.com/google/iosched)
