@@ -112,3 +112,6 @@ example apps:
  - [[Android MVP Architecture] Android App starter based on Android + MVP + Dagger2 + RxJava2 + Robolectric + Espresso + Mockito + JaCoCo](https://github.com/ravidsrk/android-mvp-starter)
  - [The camera app that takes pictures from both sides of your world ! :camera:](https://github.com/andyb129/FlipsideCamera)
  - [RxJava-android-structure](https://github.com/manuelvicnt/RxJava-android-structure)
+ - [Wire for Android](https://github.com/wireapp/wire-android)
+ - [Simple Reverse Tethering utility for Android](https://github.com/vvviperrr/SimpleRT)
+ - [Traditional roguelike game with pixel-art graphics and simple interface](https://github.com/watabou/pixel-dungeon)
