@@ -1,7 +1,7 @@
 # TODO
 [Домен запросов](https://api.fantlab.ru)
 ## 1 этап
-- [ ] [Авторизация](https://github.com/kenrube/Fantlab-client/wiki/Авторизация)
+- [x] [Авторизация](https://github.com/kenrube/Fantlab-client/wiki/Авторизация)
 - [ ] [Каталоги](https://github.com/kenrube/Fantlab-client/wiki/Каталоги)
   - [ ] [Список авторов](https://github.com/kenrube/Fantlab-client/wiki/Список-авторов)
   - [ ] [Библиография автора](https://github.com/kenrube/Fantlab-client/wiki/Библиография-автора)
