@@ -3,7 +3,7 @@
 ## 1 этап
 - [x] [Авторизация](https://github.com/kenrube/Fantlab-client/wiki/Авторизация)
 - [ ] [Каталоги](https://github.com/kenrube/Fantlab-client/wiki/Каталоги)
-  - [ ] [Список авторов](https://github.com/kenrube/Fantlab-client/wiki/Список-авторов)
+  - [x] [Список авторов](https://github.com/kenrube/Fantlab-client/wiki/Список-авторов)
   - [ ] [Библиография автора](https://github.com/kenrube/Fantlab-client/wiki/Библиография-автора)
   - [ ] [Произведение](https://github.com/kenrube/Fantlab-client/wiki/Произведение)
   - [ ] [Издание](https://github.com/kenrube/Fantlab-client/wiki/Издание)
