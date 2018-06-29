@@ -36,5 +36,4 @@
 - [Приложение для мобильных платформ](https://fantlab.ru/forum/forum2page3/topic8769page1)
 - Топ 100 Фантастика & Фэнтези: [анонс](https://fantlab.ru/blogarticle32490) и [тема](https://fantlab.ru/forum/forum2page2/topic9391page1)
 - [Сканер Fantlab для WinPhone](https://fantlab.ru/forum/forum2page3/topic9396page1)
-- [API access / DB access](https://fantlab.ru/forum/forum2page1/topic10145page1)
 - [Текущая итерация](https://fantlab.ru/forum/forum2page1/topic10144page1)
